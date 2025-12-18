@@ -1,0 +1,4 @@
+Abhängigkeit in Windows
+
+in VS Code Terminal
+pip install requests speedtest-cli

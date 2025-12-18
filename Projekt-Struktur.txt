@@ -1,0 +1,12 @@
+Projekt-Struktur
+
+netzwerk_tool/
+│
+├── main.py                # Startpunkt & GUI
+├── ip_tools.py            # IP / Subnetz / Gateway
+├── portscan.py            # Interner Portscan
+├── public_ip.py           # Öffentliche IPv4
+├── bandwidth.py           # Bandbreitenmessung
+└── requirements.txt
+
+
